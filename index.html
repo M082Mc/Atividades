@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <title>NASA APOD</title>
+</head>
+<body>
+    
+        <nav class="navbar navbar-dark bg-dark px-3" id="navbar"|>
+        <div class="imagem-container" id="imagem-container">
+        <img src="logonasa.jpg" alt="logo" height="45" width="auto">
+        </div>
+  <!--<a class="navbar-brand" href="#" >
+    
+  </a>-->
+  <span class="navbar-text text-light fs-4 mx-auto text-center" id="navbarbrand">
+    Desafio Api's
+  </span>
+  </nav>
+
+  <div class="container" id="container-principal">
+    
+    <div class="container text-center my-3">
+        <input class="form-control w-100 mx-auto text-center" type="date" id="dateInput">
+    </div>
+
+    
+      <div class="container text-center my-3" id="">
+        <div class="btn-group" role="group">
+            <button class="btn btn-outline-light" id="prev-btn">Anterior</button>
+            <button class="btn btn-outline-light" id="search-btn">Buscar imagem</button>
+            <button class="btn btn-outline-light" id="next-btn">Próximo</button>
+            <button class="btn btn-outline-light" id="today-btn">Hoje</button>
+        </div>
+    </div>
+   
+    
+
+   
+    <div class="containerindo" id="date-resultado">
+        <div class="video-container"></div>
+    </div>
+    </div>
+   
+    <script src="script.js"></script>
+</body>
+</html>
